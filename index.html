@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basit Tower Defense</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hud">
+    <h1>Mini Tower Defense</h1>
+    <div class="status">
+      <div>Dalga: <span id="wave">1</span></div>
+      <div>Altın: <span id="money">0</span></div>
+      <div>Can: <span id="lives">0</span></div>
+    </div>
+    <div class="controls">
+      <button id="startWave">Dalga Başlat</button>
+      <span class="instruction">Boş kule yuvalarına tıklayarak kule yerleştir.</span>
+    </div>
+  </header>
+  <main>
+    <canvas id="game" width="960" height="540"></canvas>
+    <aside class="info-panel">
+      <h2>Kule Bilgisi</h2>
+      <p class="info">Kule maliyeti: <strong id="towerCost">100</strong> altın</p>
+      <p>Her kule en yakın düşmana otomatik ateş eder.</p>
+      <p>Bu örnek sahne basit geometrik şekiller kullanır. Kendi model, sprite veya VFX'lerinizi kolayca entegre edebilirsiniz.</p>
+      <section class="wave-info">
+        <h3>Dalga Planı</h3>
+        <ol id="waveList"></ol>
+      </section>
+    </aside>
+  </main>
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-content">
+      <h2 id="overlayTitle"></h2>
+      <p id="overlayDescription"></p>
+      <button id="overlayButton">Tekrar Oyna</button>
+    </div>
+  </div>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
